@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Açai Energia 🍧</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <!-- 🔝 Menu fixo -->
+    <header class="header">
+        <div class="logo">
+            <h1>Açaí Energia</h1>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+
+        <nav class="nav" id="nav">
+            <a href="#inicio">Início</a>
+            <a href="#historia">História</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#monte">Monte o seu</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+
+    <!-- Vídeo do mascote -->
+    <div class="mascote">
+        <img src="img/macoste-trasp-unscreen.gif" autoplay loop muted playsinline></img>
+    </div>
+
+    <!-- 🌴 Seção Início -->
+    <section id="inicio" class="secao hero-video">
+        <video class="video-topo" src="img/Letreiro animado bem vindo ao canal gamer colorido video.mp4" autoplay loop
+            muted playsinline></video>
+
+        <div class="conteudo-topo">
+
+            <a href="#monte" class="botao">Faça seu pedido</a>
+        </div>
+    </section>
+
+    <!-- 📖 História -->
+    <section id="historia" class="secao historia">
+        <h2>Nossa História</h2>
+        <p>
+            Nossa História – Açaí Energia
+
+            Na Açaí Energia, cada copo é uma explosão de sabor e vitalidade! Inspirados pela força da Amazônia, criamos
+            um açaí fresco, natural e cheio de energia, perfeito para dar disposição e alegria ao seu dia.
+
+            Tudo começou com um sonho simples: levar o verdadeiro açaí para todos, transformando momentos comuns em
+            experiências deliciosas e revigorantes. Hoje, cada porção é feita com cuidado, frutas frescas e complementos
+            que despertam sabor e energia.
+
+            Nosso mascote alegre representa essa energia: trazendo diversão, cor e sabor em cada colherada. Aqui, você
+            não só saboreia o melhor açaí da cidade… você sente a energia da Amazônia!
+        </p>
+
+    </section>
+
+    <!-- 🍨 Cardápio -->
+    <section id="cardapio" class="secao cardapio">
+        <h2>Nosso Cardápio</h2>
+        <div class="itens-cardapio">
+            <div class="item">
+                <img src="img/acai1.png" alt="Açaí 300ml" />
+                <h3>Copo 300ml</h3>
+                <p>Açaí puro + 1 fruta + 2 acompanhamentos</p>
+                <strong>R$ 10,00</strong>
+            </div>
+            <div class="item">
+                <img src="img/acai2.png" alt="Açaí 500ml" />
+                <h3>Copo 500ml</h3>
+                <p>Açaí cremoso + 2 frutas + 3 acompanhamentos</p>
+                <strong>R$ 14,00</strong>
+            </div>
+            <div class="item">
+                <img src="img/acai3.png" alt="Açaí 700ml" />
+                <h3>Copo 700ml</h3>
+                <p>Açaí reforçado + 3 frutas + 4 acompanhamentos</p>
+                <strong>R$ 18,00</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🧋 Monte o seu -->
+    <section id="monte" class="secao monte">
+        <h2>Monte o seu Açaí</h2>
+        <p>Escolha o tamanho, frutas e complementos preferidos 😋</p>
+
+        <div class="montar">
+            <label>
+                <input type="radio" name="tamanho" />
+                <img src="img/3.png" alt="300ml" />
+                <p>300ml</p>
+            </label>
+
+            <label>
+                <input type="radio" name="tamanho" />
+                <img src="img/2.png" alt="500ml" />
+                <p>500ml</p>
+            </label>
+
+            <label>
+                <input type="radio" name="tamanho" />
+                <img src="img/1.png" alt="700ml" />
+                <p>700ml</p>
+            </label>
+        </div>
+
+        <h3>Tipos de Açaí</h3>
+        <div class="frutas" id="acai-tipos">
+            <label><input type="radio" name="acai" value="tropical" />
+                <img src="img/tropical.jpeg" />
+                <p>Açaí Tropical</p>
+            </label>
+            <label><input type="radio" name="acai" value="turbinado" />
+                <img src="img/turbinado.jpeg" alt="Açaí Turbinado" />
+                <p>Açaí Turbinado</p>
+            </label>
+            <label><input type="radio" name="acai" value="tradicional" />
+                <img src="img/tradicional.jpg" alt="Açaí Tradicional" />
+                <p>Açaí Tradicional</p>
+            </label>
+            <label><input type="radio" name="acai" value="gourmet" />
+                <img src="img/acai gourmet.jpg" alt="Açaí Gourmet" />
+                <p>Açaí Gourmet</p>
+            </label>
+        </div>
+
+        <h3>Frutas</h3>
+        <div class="frutas" id="frutas">
+            <label><input type="checkbox" data-block="turbinado" />
+                <img src="img/morango-saiba-qual-e-a-sua-importancia-para-a-sua-saude-image.jpg" alt="Morango" />
+                <p>Morango</p>
+            </label>
+            <label><input type="checkbox" />
+                <img src="img/Benefits And Nutrition Of Banana For Health (4).jpg" alt="Banana" />
+                <p>Banana</p>
+            </label>
+            <label><input type="checkbox" data-block="tradicional" />
+                <img src="img/l-intro-1663675023.jpg" alt="Kiwi" />
+                <p>Kiwi</p>
+            </label>
+            <label><input type="checkbox" />
+                <img src="img/istock-_manga_inteira_e_cortada_em_cubos.jpg" alt="Manga" />
+                <p>Manga</p>
+            </label>
+        </div>
+
+        <h3>Cremes & Coberturas</h3>
+        <div class="frutas" id="cremes">
+            <label><input type="checkbox" />
+                <img src="img/leite cond.jpeg" alt="Leite Condensado" />
+                <p>Leite condensado</p>
+            </label>
+            <label><input type="checkbox" data-block="tropical" />
+                <img src="img/Nutella.jpg" alt="Nutella" />
+                <p>Nutella</p>
+            </label>
+            <label><input type="checkbox" />
+                <img src="img/creme avela.jpg" alt="Creme de avelã" />
+                <p>Creme de avelã</p>
+            </label>
+            <label><input type="checkbox" data-block="tradicional" />
+                <img src="img/Creme de Ovomaltine.jpg" alt="Creme de Ovomaltine" />
+                <p>Creme de Ovomaltine</p>
+            </label>
+        </div>
+
+        <h3>🥜 Grãos e Crocantes</h3>
+        <div class="frutas" id="graos">
+            <label><input type="checkbox" />
+                <img src="img/granola.jpg" alt="Granola" />
+                <p>Granola</p>
+            </label>
+            <label><input type="checkbox" data-block="tropical" />
+                <img src="img/pacoca.jpg" alt="Paçoca" />
+                <p>Paçoca</p>
+            </label>
+            <label><input type="checkbox" />
+                <img src="img/amendoim torrado.jpg" alt="Amendoim torrado" />
+                <p>Amendoim torrado</p>
+            </label>
+            <label><input type="checkbox" data-block="turbinado" />
+                <img src="img/aveia-1000x600.jpg" alt="Aveia" />
+                <p>Aveia</p>
+            </label>
+        </div>
+
+        <h3>Doces & Guloseimas</h3>
+        <div class="frutas" id="cremes">
+            <label><input type="checkbox" />
+                <img src="img/kitket.jpg" alt="Kit Kat" />
+                <p>Kit Kat</p>
+            </label>
+            <label><input type="checkbox" data-block="tropical" />
+                <img src="img/chantili.jpg" alt="chantili" />
+                <p>chantili</p>
+            </label>
+            <label><input type="checkbox" />
+                <img src="img/Oreo.jpeg" alt="Oreo" />
+                <p>Oreo</p>
+            </label>
+            <label><input type="checkbox" data-block="tradicional" />
+                <img src="img/mms.jpeg" alt="MMs" />
+                <p>MMs</p>
+            </label>
+        </div>
+
+
+    </section>
+
+    <!-- 📸 Galeria -->
+    <section id="galeria" class="secao galeria">
+        <h2>Galeria</h2>
+        <div class="grid-galeria">
+            <img src="img/foto1.jpg" alt="Açaí 1" />
+            <img src="img/foto2.jpg" alt="Açaí 2" />
+            <img src="img/foto3.jpeg" alt="Açaí 3" />
+            <img src="img/foto4.jpeg" alt="Açaí 4" />
+        </div>
+
+
+        <div class="grid-galeria">
+            <img src="img/cardapio01.jpg" alt="Açaí 1" />
+            <img src="img/cardapio02.jpg" alt="Açaí 2" />
+            <img src="img/cardapio03.jpg" alt="Açaí 3" />
+            <img src="img/cardapio04.jpg" alt="Açaí 4" />
+        </div>
+    </section>
+
+    <!-- 📞 Contato -->
+    <section id="contato" class="secao contato">
+        <h2>Fale Conosco</h2>
+        <form>
+            <input type="text" placeholder="Seu nome" required />
+            <input type="email" placeholder="Seu e-mail" required />
+            <textarea placeholder="Mensagem" rows="4"></textarea>
+            <button>Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Açai Energia — Guilherme, Arthur, Igor Gabriel </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const radios = document.querySelectorAll('input[name="acai"]');
+
+            radios.forEach(radio => {
+                radio.addEventListener('change', function (event) {
+                    const selected = event.target.value;
+
+                    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+                        if (cb.dataset.block === selected) {
+                            cb.disabled = true;
+                            cb.checked = false;
+                        } else {
+                            cb.disabled = false;
+                        }
+                    });
+                });
+            });
+        });
+
+        //pwa script
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("sw.js")
+                .then(() => console.log("Service Worker registrado!"))
+                .catch(err => console.error("Erro no Service Worker:", err));
+        }
+
+
+        //serve para fazer o menu do celular funcionar
+        const menuToggle = document.getElementById("menu-toggle");
+        const nav = document.getElementById("nav");
+
+        menuToggle.addEventListener("click", () => {
+            nav.classList.toggle("show");
+        });
+
+
+    </script>
+
+</body>
+
+</html>

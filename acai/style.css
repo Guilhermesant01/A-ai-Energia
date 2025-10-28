@@ -1,0 +1,526 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #333;
+}
+
+/* Header fixo */
+/* Header fixo */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(140, 0, 255, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  color: #fff;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+/* Logo */
+.logo h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+/* Menu normal (desktop) */
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #ffccff;
+}
+
+/* Botão hamburguer (celular) */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* Responsivo para celular */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: rgba(140, 0, 255, 0.95);
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    display: none;
+  }
+
+  .nav.show {
+    display: flex;
+    animation: aparecer 0.4s ease-in-out;
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* Mascote no topo */
+.mascote {
+  position: fixed;
+  left: 250px;
+  width: 150px;
+  height: 150px;
+  z-index: 1001;
+  animation: flutuar 3s ease-in-out infinite;
+  pointer-events: none; /* <-- adiciona ISSO */
+}
+
+.mascote img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent; /* garante que o fundo do container é transparente */
+}
+
+
+
+@keyframes flutuar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Seções */
+.secao {
+  padding: 100px 20px;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.hero-video {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* ocupa toda a tela */
+  overflow: hidden;
+}
+
+.video-topo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* cobre todo o espaço */
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.conteudo-topo {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+  background: rgba(0,0,0,0.3); /* opcional: overlay para legibilidade */
+}
+
+.conteudo-topo h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  animation: fadeIn 1.5s ease-out;
+}
+
+.conteudo-topo p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  animation: fadeIn 2s ease-out;
+}
+
+
+
+.conteudo-topo .botao {
+  top: auto; /* remove a posição absoluta */
+  position: relative;
+  margin-top: 20px;
+  z-index: 1; /* acima do vídeo */
+  display: inline-block;
+  animation: fadeIn 2.5s ease-out;
+}
+
+
+
+/* Hero / topo */
+.hero {
+  background: url('img/Letreiro\ animado\ bem\ vindo\ ao\ canal\ gamer\ colorido\ video.mp4') no-repeat center center;
+  background-size: cover;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 0;
+}
+
+.hero-texto {
+  position: relative;
+  z-index: 1;
+}
+
+/* História */
+.historia {
+  background: url('img/foto loja.jpg') no-repeat center 70%; /* move a imagem mais para baixo */
+  background-size: cover;
+  color: #fff;
+  padding: 150px 20px;
+  font-size: 25px;
+  text-align: center;
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* 🔲 Fundo escuro translúcido para dar contraste ao texto */
+.historia::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.55); /* ajustável: mais escuro = mais legível */
+  z-index: 0;
+}
+
+/* ✍️ Texto sobre o fundo */
+.historia h2,
+.historia p {
+  position: relative;
+  z-index: 1;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8); /* brilho sutil no texto */
+}
+
+/* ✨ Animação suave de entrada */
+.historia h2 {
+  animation: slideInUp 1.2s ease-out forwards;
+}
+
+.historia p {
+  animation: fadeIn 2s ease-out forwards;
+}
+
+/* Keyframes */
+@keyframes slideInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+
+
+/* Cardápio */
+.cardapio {
+  background: url('img/fundo\ cardapio.jpg') no-repeat center center;
+  background-size: cover;
+  color: #fff;
+  padding: 100px 20px;
+}
+
+.itens-cardapio {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.item {
+  background: rgba(255,255,255,0.1);
+  padding: 1rem;
+  border-radius: 20px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.item:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.2);
+}
+
+.item img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+/* Monte seu Açaí */
+.monte {
+  background: linear-gradient(135deg, #ff80bf, #a200ff);
+  color: #fff;
+}
+
+.monte .montar,
+.frutas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.monte label {
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.monte img {
+  width: 120px;
+  height: 120px;
+  border-radius: 15px;
+  object-fit: cover;
+  border: 3px solid transparent;
+}
+
+.monte input {
+  display: none;
+}
+
+.monte input:checked + img {
+  border-color: #fff;
+  box-shadow: 0 0 10px #fff;
+}
+
+/* Galeria */
+.galeria {
+  background: url('img/fundo\ cardapio.jpg') no-repeat center center;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.grid-galeria img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.grid-galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Contato */
+.contato {
+  background: linear-gradient(135deg, #ffccff, #ff80bf);
+  color: #fff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+form input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+form button {
+  background: #fff;
+  color: #a200ff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #ffccff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #a200ff;
+  color: white;
+}
+
+/* Animações gerais */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes slideInLeft {
+  0% { opacity: 0; transform: translateX(-50px);}
+  100% { opacity: 1; transform: translateX(0);}
+}
+
+@keyframes slideInRight {
+  0% { opacity: 0; transform: translateX(50px);}
+  100% { opacity: 1; transform: translateX(0);}
+}
+
+/* Classe para aplicar a animação ao scroll */
+.animate {
+  opacity: 0;
+  transition: all 0.8s ease-out;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: none;
+}
+
+/* Botões */
+.conteudo-topo .botao {
+  display: inline-block;
+  position: relative; /* agora faz parte do fluxo */
+  margin-top: 80vh; /* empurra o botão para baixo do vídeo */
+  padding: 10px 25px;
+  background: #ff80bf;
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s, background 0.3s;
+  z-index: 2;
+}
+
+.botao:hover {
+  transform: scale(1.1);
+  background: #a200ff;
+}
+
+
+
+.botao:hover {
+  transform: scale(1.1);
+  background: #a200ff;
+}
+
+/* Cardápio e Monte seu Açaí */
+.item, .monte label {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.6s ease-out;
+}
+
+.item.show, .monte label.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Galeria */
+.grid-galeria img {
+  transition: transform 0.4s, filter 0.4s;
+}
+
+.grid-galeria img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* Mascote flutuando */
+@keyframes flutuar {
+  0%, 100% { transform: translateY(0);}
+  50% { transform: translateY(-10px);}
+}
+.mascote {
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+/* Fade para todas as seções */
+.secao {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-out;
+}
+
+.secao.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+ .frutas label {
+        display: inline-block;
+        margin: 10px;
+        text-align: center;
+    }
+    .frutas img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 5px;
+        transition: 0.3s;
+    }
+    .frutas input[type="checkbox"]:disabled + img {
+        opacity: 0.4; /* deixa a imagem cinza se desabilitada */
+    }
